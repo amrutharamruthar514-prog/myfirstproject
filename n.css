@@ -1,0 +1,6 @@
+body{
+    /* background-image: url("do.jpg");
+    background-repeat:no-repeat;
+    background-attachment: fixed; */
+    background:#c7c2d4 url("do.jpg") no-repeat right top;
+}
